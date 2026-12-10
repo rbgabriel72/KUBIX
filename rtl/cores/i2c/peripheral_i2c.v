@@ -31,7 +31,7 @@ module peripheral_i2c (
             cmd_bits   <= 6'd0;
             slave_addr <= 7'd0;
             tx_data    <= 8'd0;
-            prescaler  <= 16'd62; // ~100 kHz por defecto @ 25 MHz
+            prescaler  <= 16'd124; // ~100 kHz Tang Primer 25K (50 MHz) 
         end else begin
             cmd_strobe <= 1'b0;
             if (wr) begin
